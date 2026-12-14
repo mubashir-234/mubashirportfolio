@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <title>Mubashir Ahmed Khan | Computer Science Student and Web Developer</title>
+  <meta name="description" content="Portfolio of Mubashir Ahmed Khan, a BS Computer Science student at Muhammad Ali Jinnah University and founder of ElectraFind.">
+  <meta name="theme-color" content="#13233A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2313233A'/%3E%3Cpath d='M56 10 24 56h22l-6 34 36-48H54z' fill='%23FFC81E'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a/>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top">Mubashir</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to dark mode">
+        <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">
+        <span class="sr">Menu</span>
+        <span class="bars" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+  </header>
+  <div class="overlay" id="overlay"></div>
+
+  <main id="main">
+    <!-- INTRODUCTION -->
+    <section class="hero" id="top">
+      <div class="blob b1"></div><div class="blob b2"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="hello"><span class="dot"></span>Welcome to my portfolio</p>
+          <h1>Mubashir Ahmed Khan</h1>
+          <p class="role">BS Computer Science student and full-stack web developer</p>
+          <p class="lead">I am a student of Computer Science at Muhammad Ali Jinnah University, Pakistan, where I am working toward my Bachelor of Science degree. My focus is full-stack web development and database systems, and I am the founder of ElectraFind, a platform that connects customers with electricians. My goal is to become a professional software engineer who builds reliable, practical products that solve everyday problems for people in Pakistan.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">View my projects</a>
+            <a class="btn" href="#contact">Contact me</a>
+          </div>
+          <ul class="stats">
+            <li><strong data-count="7">7</strong><span>Projects</span></li>
+            <li><strong data-count="3">3</strong><span>Certifications</span></li>
+            <li><strong data-count="96" data-suffix="%">96%</strong><span>Grade in CS403</span></li>
+          </ul>
+        </div>
+        <div class="photo-wrap">
+          <div class="photo-frame"><img src="images/mubashir.jpg" width="800" height="1000" alt="Portrait of Mubashir Ahmed Khan"></div>
+          <span class="chip-float c1">ElectraFind founder</span>
+          <span class="chip-float c2">BSCS student</span>
+          <span class="chip-float c3">Web developer</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap intro-bar">
+      <dl class="facts-grid">
+        <div class="fact"><dt>Studying at</dt><dd>Muhammad Ali Jinnah University, Pakistan</dd></div>
+        <div class="fact"><dt>Pursuing</dt><dd>Bachelor of Science in Computer Science</dd></div>
+        <div class="fact"><dt>Focus</dt><dd>Full-stack web development and database systems</dd></div>
+        <div class="fact"><dt>Goal</dt><dd>To become a software engineer who builds reliable, practical products for Pakistan</dd></div>
+      </dl>
+    </div>
+
+    <div class="marquee" aria-hidden="true"><div class="track"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Firebase</span><span>ASP.NET Core</span><span>SQL Server</span><span>PHP</span><span>Docker</span><span>Git and GitHub</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Firebase</span><span>ASP.NET Core</span><span>SQL Server</span><span>PHP</span><span>Docker</span><span>Git and GitHub</span></div></div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap two-col">
+        <div>
+          <h2><span class="num">01</span>About me</h2>
+          <p class="sub">A developer who builds software for real users.</p>
+        </div>
+        <div class="prose">
+          <p>I enjoy projects with a real user at the other end. That is why I created ElectraFind for the Pakistani market, where customers book electricians, chat with them and follow the job in real time.</p>
+          <p>Alongside web development, I study databases, operating systems and computer organization, so I care about how an application behaves under the hood as much as how it looks.</p>
+
+          <div class="edu">
+            <h3>Education</h3>
+            <p class="edu-title">BS Computer Science</p>
+            <p class="meta">Muhammad Ali Jinnah University, Pakistan, 2024 to present</p>
+            <p class="meta">Coursework: Database Management Systems, Operating Systems, Computer Organization and Assembly</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section alt" id="skills">
+      <div class="wrap">
+        <h2><span class="num">02</span>Skills</h2>
+        <p class="sub">The tools I use most, grouped by what I use them for.</p>
+        <div class="skill-grid">
+          <div class="skill-group">
+            <h3>Front end</h3>
+            <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Vite</li><li>Bootstrap</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Back end and data</h3>
+            <ul class="chips"><li>Firebase Auth</li><li>Firestore</li><li>SQL Server</li><li>MySQL</li><li>PHP</li><li>ASP.NET Core</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools and platforms</h3>
+            <ul class="chips"><li>Git and GitHub</li><li>Docker</li><li>Ubuntu Linux</li><li>Vercel</li><li>Google Maps APIs</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Computer science foundations</h3>
+            <ul class="chips"><li>Database systems</li><li>Operating systems</li><li>Computer organization</li><li>Assembly</li><li>Data analytics basics</li><li>AI fundamentals</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <h2><span class="num">03</span>Projects</h2>
+        <p class="sub">Select a project to see its full details.</p>
+
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter" type="button" data-filter="database" aria-pressed="false">Database</button>
+        </div>
+
+        <div class="projects" id="projectGrid">
+          <article class="project featured" data-cat="web">
+            <h3><a class="card-link" href="#project-electrafind" data-id="electrafind">ElectraFind</a></h3>
+            <p class="tag">Web application, founder project</p>
+            <p>A platform that connects customers with electricians across Pakistan, with real-time booking and chat.</p>
+            <ul class="chips small"><li>React</li><li>Firebase</li><li>Firestore</li><li>Google Maps API</li><li>Vercel</li></ul>
+            <div class="card-actions"><a class="repo-link" href="https://github.com/mubashir-234/ElectraFind" target="_blank" rel="noopener">View on GitHub</a><span class="more" aria-hidden="true">View details</span></div>
+          </article>
+          <article class="project" data-cat="database">
+            <h3><a class="card-link" href="#project-library-management" data-id="library-management">Library Management System</a></h3>
+            <p class="tag">Database, full stack</p>
+            <p>A library system rebuilt from PHP and MySQL into ASP.NET Core with SQL Server.</p>
+            <ul class="chips small"><li>ASP.NET Core</li><li>ADO.NET</li><li>SQL Server</li><li>PHP</li><li>MySQL</li></ul>
+            <div class="card-actions"><a class="repo-link" href="https://github.com/mubashir-234/Library-Menagement-System" target="_blank" rel="noopener">View on GitHub</a><span class="more" aria-hidden="true">View details</span></div>
+          </article>
+          <article class="project" data-cat="web">
+            <h3><a class="card-link" href="#project-shoe-store" data-id="shoe-store">Shoe store</a></h3>
+            <p class="tag">Web application, e-commerce</p>
+            <p>A mobile-first online shoe store with a responsive grid and hamburger navigation.</p>
+            <ul class="chips small"><li>React</li><li>Vite</li><li>Bootstrap</li></ul>
+            <span class="more" aria-hidden="true">View details</span>
+          </article>
+          <article class="project" data-cat="web">
+            <h3><a class="card-link" href="#project-burger-website" data-id="burger-website">Burger website</a></h3>
+            <p class="tag">Web application, restaurant</p>
+            <p>A restaurant website with a full-width hero, shared navbar and footer, and a mobile menu.</p>
+            <ul class="chips small"><li>React</li><li>Vite</li><li>React Router</li></ul>
+            <span class="more" aria-hidden="true">View details</span>
+          </article>
+          <article class="project" data-cat="web">
+            <h3><a class="card-link" href="#project-contact-app" data-id="contact-app">Contact manager</a></h3>
+            <p class="tag">Web application, Firebase</p>
+            <p>A contact app where each contact can be edited on its own card, with data stored in Firebase.</p>
+            <ul class="chips small"><li>React</li><li>Firebase</li><li>Context API</li></ul>
+            <span class="more" aria-hidden="true">View details</span>
+          </article>
+          <article class="project" data-cat="database">
+            <h3><a class="card-link" href="#project-sql-quiz" data-id="sql-quiz">SQL quiz prep tool</a></h3>
+            <p class="tag">Database, learning tool</p>
+            <p>A practice app that grew from multiple-choice questions to real-world SQL scenarios.</p>
+            <ul class="chips small"><li>SQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+            <span class="more" aria-hidden="true">View details</span>
+          </article>
+          <article class="project" data-cat="web">
+            <h3><a class="card-link" href="#project-portfolio" data-id="portfolio">Personal portfolio</a></h3>
+            <p class="tag">Web, deployment</p>
+            <p>This website, built with plain HTML, CSS and JavaScript and published on GitHub Pages.</p>
+            <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Docker</li><li>GitHub Pages</li></ul>
+            <span class="more" aria-hidden="true">View details</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section alt" id="achievements">
+      <div class="wrap">
+        <h2><span class="num">04</span>Achievements</h2>
+        <p class="sub">Milestones so far.</p>
+        <ul class="timeline">
+          <li><strong>Founded ElectraFind</strong><span>Built and deployed a live two-sided marketplace for electricians in Pakistan.</span></li>
+          <li><strong>Rebuilt one system in two stacks</strong><span>Moved a library management system from PHP and MySQL to ASP.NET Core with SQL Server.</span></li>
+          <li><strong>Scored 96% in CS403 at Saylor University</strong><span>Completed Introduction to Modern Database Systems in June 2026.</span></li>
+          <li><strong>Completed two Google courses on Coursera</strong><span>Data foundations in September 2026 and AI fundamentals in December 2026.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section" id="certifications">
+      <div class="wrap">
+        <h2><span class="num">05</span>Certifications</h2>
+        <p class="sub">Completed courses with certificates you can check.</p>
+        <div class="certs">
+          <article class="cert">
+            <p class="issuer">Saylor University</p>
+            <h3>CS403: Introduction to Modern Database Systems</h3>
+            <p class="meta">Issued June 24, 2026</p>
+            <ul class="facts">
+              <li>Grade: 96%</li>
+              <li>29 course hours</li>
+              <li>2.9 continuing education units (IACET accredited provider)</li>
+            </ul>
+            <p class="meta">Certificate ID: 1600251945MK</p>
+            <div class="cert-links">
+              <a href="certificates/saylor-cs403-database-systems.pdf" target="_blank" rel="noopener">View certificate (PDF)</a>
+            </div>
+          </article>
+
+          <article class="cert">
+            <p class="issuer">Google, offered through Coursera</p>
+            <h3>Foundations: Data, Data, Everywhere</h3>
+            <p class="meta">Issued September 14, 2026</p>
+            <ul class="facts">
+              <li>Online course authorized by Google</li>
+              <li>Identity confirmed by Coursera</li>
+            </ul>
+            <div class="cert-links">
+              <a href="https://coursera.org/verify/AM69YEKXQCIC" target="_blank" rel="noopener">Verify on Coursera</a>
+              <a href="certificates/google-data-foundations.pdf" target="_blank" rel="noopener">View certificate (PDF)</a>
+            </div>
+          </article>
+
+          <article class="cert">
+            <p class="issuer">Google, offered through Coursera</p>
+            <h3>AI Fundamentals</h3>
+            <p class="meta">Issued December 9, 2026</p>
+            <ul class="facts">
+              <li>Online course authorized by Google</li>
+              <li>Identity confirmed by Coursera</li>
+            </ul>
+            <div class="cert-links">
+              <a href="https://coursera.org/verify/NKCG93095BJI" target="_blank" rel="noopener">Verify on Coursera</a>
+              <a href="certificates/google-ai-fundamentals.pdf" target="_blank" rel="noopener">View certificate (PDF)</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section alt" id="contact">
+      <div class="wrap two-col">
+        <div>
+          <h2><span class="num">06</span>Contact</h2>
+          <p class="sub">Have a project or an opportunity in mind? Send me a message.</p>
+          <ul class="links">
+            <li><span class="label">Email</span><a data-link="email" href="mailto:mubbashir221@gmail.com">mubbashir221@gmail.com</a></li>
+            <li><span class="label">GitHub</span><a data-link="github" href="https://github.com/mubashir-234" target="_blank" rel="noopener">github.com/mubashir-234</a></li>
+            <li><span class="label">LinkedIn</span><a data-link="linkedin" href="https://www.linkedin.com/in/mubashir-khan-1082a62b4/" target="_blank" rel="noopener">linkedin.com/in/mubashir-khan-1082a62b4</a></li>
+          </ul>
+        </div>
+        <form class="form" id="contactForm" novalidate>
+          <label class="field"><span>Your name</span><input type="text" id="cName" autocomplete="name" required></label>
+          <label class="field"><span>Your email</span><input type="email" id="cEmail" autocomplete="email" required></label>
+          <label class="field"><span>Message</span><textarea id="cMsg" rows="5" required></textarea></label>
+          <p class="form-msg" id="formMsg" role="status"></p>
+          <button class="btn primary" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Mubashir Ahmed Khan. Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Project details -->
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" id="dialogClose" type="button">Close</button>
+    <div class="dialog-body" id="dialogBody"></div>
+  </dialog>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top"></button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
