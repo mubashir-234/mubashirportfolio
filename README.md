@@ -37,4 +37,4 @@ Open `index.html` in any browser.
 
 The site is published with GitHub Pages from the `main` branch (root folder).
 
-Live site: _add your GitHub Pages URL here_
+Live site: https://mubashir-234.github.io/mubashir-portfolio/
